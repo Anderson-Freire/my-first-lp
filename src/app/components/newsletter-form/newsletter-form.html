@@ -1,0 +1,18 @@
+<section class="form-section">
+    <div class="text">
+        <h3 class="form-text">FIQUE POR DENTRO DAS TENDÊNCIAS</h3>
+        <p class="form-paragraph">O mundo dos negócios está em constante transformação, e acompanhar as mudanças é
+            essencial para quem deseja
+            se destacar e alcançar resultados consistentes. Aqui, você encontra conteúdos atualizados sobre as
+            principais tendências do mercado, inovações que estão redefinindo estratégias empresariais e boas práticas
+            que impulsionam o crescimento sustentável.</p>
+    </div>
+    <form [formGroup]="newsletterForm">
+        <label for="name">Name</label>
+        <input id="name" formControlName="name">
+        <label for="email">Email</label>
+        <input id="email" formControlName="email">
+        <app-btn-primary btn-text="se inscreva" variant="secondary" (submit)="onSubmit()"
+            [disabled]="!newsletterForm.valid"></app-btn-primary>
+    </form>
+</section>
